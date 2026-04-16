@@ -1,0 +1,36 @@
+{
+  "name": "dep-diff",
+  "version": "1.0.0",
+  "description": "Dependency diff for CI — see exactly what npm packages changed in a PR",
+  "type": "module",
+  "bin": {
+    "dep-diff": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "dependency",
+    "diff",
+    "npm",
+    "ci",
+    "pull-request",
+    "semver",
+    "changelog"
+  ],
+  "author": "mariotavarez",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
